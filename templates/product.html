@@ -1,0 +1,112 @@
+{% extends 'layout.html' %}
+
+{% block extra_css %}
+<link rel="stylesheet" type="text/css" href="/static/css/product.css">
+{% endblock %}
+
+{% block content %}
+
+
+<div class="product_area">
+    <div class="product_div">
+        <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active products_btn" id="v-pills-aiis-tab" data-bs-toggle="pill"
+                data-bs-target="#v-pills-aiis" type="button" role="tab" aria-controls="v-pills-aiis"
+                aria-selected="true">AIIS</button>
+            <button class="nav-link products_btn" id="v-pills-profile-tab" data-bs-toggle="pill"
+                data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile"
+                aria-selected="false">Profile</button>
+        </div>
+        <div class="content" id="v-pills-tabContent">
+            <div class="tab-pane fade show active product_content" id="v-pills-aiis" role="tabpanel"
+                aria-labelledby="v-pills-aiis-tab">
+                <div class="image-gallery">
+                    <div class="main-image">
+                        <img class="img-fluid" id="mainDisplay" src="/static/pic/AIIS.png" alt="主圖片">
+                    </div>
+                    <div class="thumbnails">
+                        <img class="img-fluid" src="/static/pic/AIIS.png" alt="縮圖1" onclick="switchImage(this, 0)">
+                        <img class="img-fluid" src="/static/pic/AIIS_1.png" alt="縮圖2" onclick="switchImage(this, 1)">
+                    </div>
+                </div>
+                <div class="product_describe">
+                    <div class="product_title">人工智慧推論系統
+                        Artificial Intelligence Inference System (AIIS)
+                    </div>
+                    <p class="product_detail">
+                        管理功能：
+                        系統以Docker輕量化佈署
+                        完善的人員權限管理功能
+                        具專案管理功能
+                        加速AI推論上線的時程</br>
+                        模型功能：
+                        支援單一模型多GPU及單一GPU多模型的佈建
+                        統一管理各種模型框架：如Tensorflow, Pytorch, ONNX等
+                        彈性的多模型管理
+                        模型推論加速 (TensorRT)
+                        大語言模型整合</br>
+                        資料接口：
+                        可API介接PACS/RIS/HIS等醫療系統
+                        可單次或批次上傳推論資料
+                        串接生成式AI</br>
+                        呈現：
+                        推論結果呈現
+                        連結生成式AI
+                        視覺化的資源管理介面
+                    </p>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">...
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+{% endblock %}
+
+{% block script %}
+<script>
+    const mainImg = document.getElementById("mainDisplay");
+    const thumbs = document.querySelectorAll(".thumbnails img");
+    const images = Array.from(thumbs).map(img => img.src);
+    let currentIndex = 0;
+    let interval;
+
+    function switchImage(el, index) {
+        clearInterval(interval); // 停止自動輪播，重新開始
+        setImage(index);
+        startAutoSlide();
+    }
+
+    function setImage(index) {
+        mainImg.style.opacity = 0;
+
+        const newSrc = images[index];
+        const imgPreload = new Image();
+        imgPreload.onload = () => {
+            mainImg.src = newSrc;
+            mainImg.style.opacity = 1;
+        };
+        imgPreload.src = newSrc;
+
+        thumbs.forEach(img => img.classList.remove("active"));
+        thumbs[index].classList.add("active");
+        currentIndex = index;
+    }
+
+    function startAutoSlide() {
+        interval = setInterval(() => {
+            let nextIndex = (currentIndex + 1) % images.length;
+            setImage(nextIndex);
+        }, 4000); // 每 4 秒切換
+    }
+
+    // 初始啟動自動輪播
+    setImage(0);
+    startAutoSlide();
+
+</script>
+{% endblock %}

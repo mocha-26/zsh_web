@@ -1,0 +1,132 @@
+{% extends 'layout.html' %}
+
+{% block extra_css %}
+<link rel="stylesheet" type="text/css" href="/static/css/about.css">
+{% endblock %}
+
+{% block content %}
+
+<div id="about_container">
+    <div id="wave-bg">
+    </div>
+    <div id="about_banner">
+    </div>
+
+    <div class="main_content pt-5">
+        <div class="content">
+            <h2 class="text-center about_title">關於展市華</h2>
+            <div class="about_content">
+                <p>
+                    展市華科技成立於 2018 年 9 月，是一家專注於人工智慧（AI）技術的新創平台公司，由來自資料科學、資訊工程、機器學習等多領域的專家所組成。團隊致力於運用 AI
+                    技術，提供符合各產業需求的解決方案。
+
+                    我們與人工智慧領導品牌 NVIDIA
+                    及多家系統整合商緊密合作，攜手打造全方位的平台架構與解決方案，促進人工智慧的落地應用。我們期望將技術廣泛應用於各行各業，並與不同領域的專業夥伴攜手迎接挑戰，同時高度重視資料與使用者的安全，確保在技術推動過程中的信任與保障。
+                </p>
+                <!-- The Timeline -->
+                <div class="timeline_area">
+                    <ul class="timeline">
+                        <!-- Item 1 -->
+                        <li>
+                            <div class="direction-r">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2018-</span>展市華創立</span>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Item 2 -->
+                        <li>
+                            <div class="direction-l">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2018-</span>投入醫療人工智慧模型開發</span>
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <!-- Item 3 -->
+                        <li>
+                            <div class="direction-r">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2019-</span>與長庚醫院合作</span>
+                                </div>
+                                <div class="desc">
+                                    與長庚醫院簽訂 5 年合作意向書(MOU)、保密協議(NDA)及共同開發協議(CRADA)
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Item 4 -->
+                        <li>
+                            <div class="direction-l">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2019年底-</span>投入人工智慧醫療影像平台發展</span>
+                                </div>
+                            </div>
+                        </li>
+                        <!-- Item 5 -->
+                        <li>
+                            <div class="direction-r">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2020-</span>NVIDIA Inception Program</span>
+                                </div>
+                                <div class="desc">
+                                    加入NVIDIA INCEPTION AND NVIDIA PARTNER NETWORK
+                                </div>
+                            </div>
+                        </li>
+                        <!-- Item 6 -->
+                        <li>
+                            <div class="direction-l">
+                                <div class="flag-wrapper">
+                                    <span class="flag"><span class="time">2020-2021-</span>人工智慧推論系統</span>
+                                </div>
+                                <div class="desc">
+                                    開發人工智慧推論系統與進行銷售
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+                    <p>
+                        公司兩大目標:
+                        發展各種人工智慧應用軟體及加速人工智慧開發與應用。
+                        協助各產業發展人工智慧技術與模型，並加速人工智慧應用於現場工作，降低現場人員工作負擔。
+                        NVIDIA技術認證與支援
+                        我們是NVIDIA原廠合作夥伴-參與NVIDIA INCEPTION AND NVIDIA PARTNER NETWORK (NVIDIA 合作夥伴計畫)
+                        ，可以為客戶提供原廠第一手的技術支援及軟硬體整合的服務需求。
+                        本公司專注於發展AI工具與模型，協助進行AI相關研究並導入現場應用，目前已陸續與多家業者洽談合作，期望奠定長期穩定關係基礎。
+
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- content end -->
+    </div>
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="/static/js/vanta.net.min.js"></script>
+<script>
+    VANTA.NET({
+        el: "#wave-bg",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        color: 0x0,
+        backgroundColor: 0xffffff,
+        points: 8.00,
+        maxDistance: 20.00,
+        spacing: 20.00
+    })
+</script>
+{% endblock %}

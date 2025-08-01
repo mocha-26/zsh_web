@@ -1,0 +1,129 @@
+{% extends 'layout.html' %}
+
+{% block extra_css %}
+<link rel="stylesheet" type="text/css" href="/static/css/index.css">
+{% endblock %}
+
+{% block content %}
+
+<div class="banner-wrapper">
+    <img src="/static/pic/patrick-tomasso-5eZu5p0vSPg-unsplash.jpg" class="banner-img img-fluid" />
+    <div id="banner_content">
+        <span class="text-part left">Lorem ipsum dolor </span>
+        <span class="text-part right">Cumque reiciendis ratione.</span>
+    </div>
+</div>
+
+<div id="all_content">
+    <!-- 最新消息 -->
+    <div class="news_area">
+        <div class="news_content">
+            <h2 class="text-center my-5">
+                <div class="d-inline">最新消息</div>
+            </h2>
+            <div class="news_card">
+                <div class="row row-cols-1 row-cols-lg-3 g-1 g-lg-3">
+                    <div class="post-module col" onclick="location.href='/news_detail'">
+                        <div class="post-content">
+                            <div class="thumbnail">
+                                <img src="/static/pic/image.webp">
+                            </div>
+                            <div class="describe">
+                                <h1 class="title">最接地氣的人工智慧服務！AI新創–展市華–攜手NVIDIA推人工智慧推論系統</h1>
+                                <h2 class="sub_title">無論人工智慧模型有多好，不能順利佈署到真實環境，一切枉然！</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-module col" onclick="location.href='/news_detail'">
+                        <div class="post-content">
+                            <div class="thumbnail">
+                                <img src="/static/pic/image.webp">
+                            </div>
+                            <div class="describe">
+                                <h1 class="title">最接地氣的人工智慧服務！AI新創–展市華–攜手NVIDIA推人工智慧推論系統</h1>
+                                <h2 class="sub_title">無論人工智慧模型有多好，不能順利佈署到真實環境，一切枉然！</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-module col" onclick="location.href='/news_detail'">
+                        <div class="post-content">
+                            <div class="thumbnail">
+                                <img src="/static/pic/image.webp">
+                            </div>
+                            <div class="describe">
+                                <h1 class="title">最接地氣的人工智慧服務！AI新創–展市華–攜手NVIDIA推人工智慧推論系統</h1>
+                                <h2 class="sub_title">無論人工智慧模型有多好，不能順利佈署到真實環境，一切枉然！</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="more_btn">
+                <a href="{{ url_for('news') }}"> ── view more</a>
+            </div>
+        </div>
+    </div>
+    <!-- end -->
+
+    <!-- 關於我們 -->
+    <div class="about_div position-relative">
+        <div class="about_sub">About Us</div>
+        <div class="about_content main_content">
+            <div class="about_txt">
+                <div class="about_header">
+                    <div class="about_title">關於我們</div>
+                </div>
+                <p>展市華科技成立於 2018 年 9 月，專注於人工智慧（AI）工具與模型的研發，
+                    我們由一群資料科學、資訊工程與機器學習等多領域專家組成的團隊。團隊致力於運用 AI
+                    技術，為各產業量身打造符合需求的解決方案。</br>
+
+                    我們與人工智慧領導品牌 NVIDIA 及多家系統整合商緊密合作，共同打造全方位的平台架構與解決方案，促進 AI
+                    技術的實際落地應用。展望未來，我們期望將技術廣泛應用於各行各業，並與多領域專業夥伴攜手迎接挑戰。同時，我們高度重視資料與使用者安全，致力於在推動技術創新的同時，建立信任與保障。
+                </p>
+                <div class="more_btn text-end">
+                    <a href="{{ url_for('about') }}"> ── view more</a>
+                </div>
+
+            </div>
+            <div class="about_img">
+                <img class="img-fluid" src="/static/pic/shutterstock_1089540233.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- end -->
+
+    <!-- 產品 -->
+    <div class="product_area">
+        <div class="main_content">
+            <!-- <div class="product_sub">Products</div> -->
+            <div class="product_div">
+                <div class="product_title">產品</div>
+                <div class="product_sub">Products</div>
+                <div class="row row-cols-1 row-cols-lg-2 g-4 product_content w-100">
+                    <div class="col">
+                        <div class="card">
+                            <img src="/static/pic/AIIS.png" class="card-img" alt="...">
+                        </div>
+                        <h5 class="card-title text-center mt-5">人工智慧推論系統</br>
+                            Artificial Intelligence Inference System</h5>
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+                            <img src="/static/pic/virtual-reality-6845814_1280.jpg" class="card-img" alt="...">
+                        </div>
+                        <h5 class="card-title text-center mt-5">人工智慧推論系統</br>
+                            Artificial Intelligence Inference System</h5>
+                    </div>
+                </div>
+                <div class="more_btn"><a href="{{ url_for('product') }}"> ── view more</a></div>
+            </div>
+        </div>
+    </div>
+    <!-- end -->
+
+</div>
+{% endblock %}
+
+{% block script %}
+{% endblock %}

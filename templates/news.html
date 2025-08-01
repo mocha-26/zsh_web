@@ -1,0 +1,82 @@
+{% extends 'layout.html' %}
+
+{% block extra_css %}
+<link rel="stylesheet" type="text/css" href="/static/css/news.css">
+{% endblock %}
+
+{% block content %}
+<div class="news_banner">
+    <h1>最新消息 News</h1>
+    <img class="img-fluid" src="/static/pic/shutterstock_1135201928.jpg" alt="">
+</div>
+<div class="news_container">
+
+    <div class="main_content">
+        <div class="news_content">
+            <!-- 最新消息 -->
+            <div class="news_card mb-5">
+                <div class="row row-cols-1 row-cols-lg-1 g-4 w-100">
+                    <div class="col wrap">
+                        <div class="timestamp">
+                            <div class="year">2021</div>
+                            <div class="date">Sept. 23</div>
+                        </div>
+                        <div class="card_img" onclick="location.href='/news_detail'">
+                            <img src="/static/pic/image.webp" class="img-fluid" alt="...">
+                        </div>
+                        <div class="post-content">
+                            <h1 class="title" onclick="location.href='/news_detail'">最接地氣的人工智慧服務！AI新創–展市華–攜手NVIDIA推人工智慧推論系統</h1>
+                            <h2 class="sub_title">無論人工智慧模型有多好，不能順利佈署到真實環境，一切枉然！</h2>
+                            <div class="more_btn" onclick="location.href='/news_detail'">view more <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                    height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col wrap">
+                        <div class="timestamp">
+                            <div class="year">2025</div>
+                            <div class="date">July 24</div>
+                        </div>
+                        <div class="card_img">
+                            <img src="/static/pic/fiber-4814456_1280.jpg" class="img-fluid" alt="...">
+                        </div>
+                        <div class="post-content">
+                            <h1 class="title">最接地氣的人工智慧服務！AI新創–展市華–攜手NVIDIA推人工智慧推論系統</h1>
+                            <h2 class="sub_title">無論人工智慧模型有多好，不能順利佈署到真實環境，一切枉然！</h2>
+                            <div class="more_btn">view more <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                    height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav aria-label="Page navigation example">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link">Previous</a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+
+{% endblock %}
